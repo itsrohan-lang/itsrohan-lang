@@ -121,7 +121,7 @@ tools_and_technologies:
 <p align="center">
   <a href="https://github.com/itsrohan-lang">
     <img height="180em" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=itsrohan-lang&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
-    <img height="180em" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=itsrohan-lang&layout=compact&theme=radical&hide_border=true" />
+    <img height="180em" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=itsrohan-lang&layout=compact&theme=radical&hide_border=true&exclude_repo=kernel_samsung_a36xq,vendor_samsung_a36xq,vendor_samsung_camera,device_samsung_a36xq" />
   </a>
 </p>
 
