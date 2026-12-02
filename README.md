@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </h1>
 
-<h1 align="center">Hi there, I'm <a href="https://github.com/itsrohan-lang">Rohan</a> <img src="https://raw.githubusercontent.com/kaikru1699/my-images/refs/heads/main/Hi_Hello_Hey_Hi_Hey.gif" width="30"/></h1>
+<h1 align="center">Hi there, I'm <a href="https://github.com/itsrohan-lang">Rohan</a> <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30"/></h1>
 
 <h3 align="center">Aspiring Data Engineer • Cloud & Big Data Enthusiast</h3>
 
@@ -132,7 +132,7 @@ tools_and_technologies:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsrohan-lang&bg_color=0D1117&color=79C0FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true" width="100%"/>
+  <img src="https://ghchart.rshah.org/79C0FF/itsrohan-lang" alt="itsrohan-lang's contribution chart" width="100%"/>
 </p>
 
 <br>
